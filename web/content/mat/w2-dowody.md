@@ -241,3 +241,42 @@ $(2k+1)^2 + (2k+3)^2 - 2 = 4k^2 + 4k + 1 + 4k^2 + 12k + 9 - 2 = 8k^2 + 16k + 8 =
 - 1 pkt: wyłączenie 8 przed nawias
 - 1 pkt: wniosek
 :::
+
+::: q open 3 d3 tag=woj
+Udowodnij, że dla każdej liczby naturalnej $n$ liczba $n^3 - n$ jest podzielna przez 6.
+:: model
+$n^3 - n = n(n^2 - 1) = (n - 1)n(n + 1)$ — iloczyn trzech kolejnych liczb całkowitych. Wśród nich jest co najmniej jedna parzysta (podzielność przez 2) i dokładnie jedna podzielna przez 3. Ponieważ 2 i 3 są względnie pierwsze, iloczyn dzieli się przez 6.
+:: klucz
+- 1 pkt: rozkład na $(n-1)n(n+1)$
+- 1 pkt: uzasadnienie podzielności przez 2 i przez 3
+- 1 pkt: wniosek (2 i 3 względnie pierwsze)
+:::
+
+::: q open 3 d3 tag=woj
+Udowodnij, że jeśli $a > 0$ i $b > 0$, to $\frac{a}{b} + \frac{b}{a} \geq 2$.
+:: model
+Mnożymy obie strony przez $ab > 0$: $a^2 + b^2 \geq 2ab$ ⇔ $a^2 - 2ab + b^2 \geq 0$ ⇔ $(a - b)^2 \geq 0$ — prawda dla dowolnych $a, b$. Przekształcenia są równoważne (mnożenie przez liczbę dodatnią), więc teza zachodzi; równość dla $a = b$.
+:: klucz
+- 1 pkt: pomnożenie przez $ab$ z uzasadnieniem $ab > 0$
+- 1 pkt: sprowadzenie do $(a - b)^2 \geq 0$
+- 1 pkt: wniosek (równoważność przekształceń)
+:::
+
+::: q open 3 d3 tag=woj
+W równoległoboku $ABCD$ punkt $M$ jest środkiem boku $BC$. Odcinek $AM$ przecina przekątną $BD$ w punkcie $P$. Udowodnij, że $|BP| = \frac{1}{3}|BD|$.
+:: model
+Trójkąty $BPM$ i $DPA$ są podobne (kąty wierzchołkowe przy $P$ równe, $\angle PBM = \angle PDA$ jako naprzemianległe, bo $BC \parallel AD$). Skala podobieństwa: $\frac{|BM|}{|DA|} = \frac{1}{2}$ (bo $|BM| = \frac{1}{2}|BC| = \frac{1}{2}|AD|$). Zatem $|BP| = \frac{1}{2}|PD|$, czyli $|BP| = \frac{1}{3}|BD|$.
+:: klucz
+- 1 pkt: wskazanie trójkątów podobnych z uzasadnieniem kątów
+- 1 pkt: skala $\frac{1}{2}$
+- 1 pkt: wniosek $|BP| : |PD| = 1 : 2$
+:::
+
+::: q open 2 d2
+Udowodnij, że suma liczby dwucyfrowej i liczby zapisanej tymi samymi cyframi w odwrotnej kolejności jest podzielna przez 11.
+:: model
+$(10a + b) + (10b + a) = 11a + 11b = 11(a + b)$ — podzielna przez 11.
+:: klucz
+- 1 pkt: zapis obu liczb
+- 1 pkt: przekształcenie do $11(a + b)$ i wniosek
+:::

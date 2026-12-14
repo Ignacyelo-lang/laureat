@@ -304,3 +304,35 @@ Oblicz $(2\sqrt{3} + 1)^2 - (2\sqrt{3} - 1)^2$.
 :: wyj
 Różnica kwadratów: $[(2\sqrt{3}+1) - (2\sqrt{3}-1)] \cdot [(2\sqrt{3}+1) + (2\sqrt{3}-1)] = 2 \cdot 4\sqrt{3} = 8\sqrt{3}$.
 :::
+
+::: q num 3 d3 tag=woj
+Wiadomo, że $a - b = 3$ i $a^2 + b^2 = 29$. Oblicz $(a + b)^2$.
+:: ans 49
+:: wyj
+$(a - b)^2 = a^2 + b^2 - 2ab$ → $9 = 29 - 2ab$ → $2ab = 20$. $(a + b)^2 = 29 + 20 = 49$.
+:::
+
+::: q single 2 d2
+Liczba $(\sqrt{7} + \sqrt{3})^2 + (\sqrt{7} - \sqrt{3})^2$ jest równa:
+- $10$
++ $20$
+- $20 + 4\sqrt{21}$
+- $4\sqrt{21}$
+:::
+
+::: q num 3 d3 tag=woj
+Oblicz wartość wyrażenia $\frac{2025^2 - 4}{2023 \cdot 2027} \cdot 2025$. (Wskazówka: przekształć licznik i mianownik.)
+:: ans 2025
+:: wyj
+$2025^2 - 4 = (2025 - 2)(2025 + 2) = 2023 \cdot 2027$, więc ułamek = 1; wynik 2025.
+:::
+
+::: q open 3 d3 tag=woj
+Wykaż, że liczba $\sqrt{9 - 4\sqrt{5}} - \sqrt{5}$ jest całkowita.
+:: model
+$9 - 4\sqrt{5} = 4 - 4\sqrt{5} + 5 = (2 - \sqrt{5})^2$, więc $\sqrt{9 - 4\sqrt{5}} = |2 - \sqrt{5}| = \sqrt{5} - 2$ (bo $\sqrt{5} > 2$). Zatem liczba $= \sqrt{5} - 2 - \sqrt{5} = -2$ — jest całkowita.
+:: klucz
+- 1 pkt: zapis $9 - 4\sqrt{5}$ jako $(2 - \sqrt{5})^2$ (lub $(\sqrt{5} - 2)^2$)
+- 1 pkt: $\sqrt{(2-\sqrt{5})^2} = \sqrt{5} - 2$ — uwzględnienie wartości bezwzględnej
+- 1 pkt: wynik $-2$ i wniosek
+:::

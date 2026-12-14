@@ -166,3 +166,42 @@ Kąty: 60°, 60°, 120°, 120°. Obwód 22 → ramiona razem 4, ramię $c = 2$. 
 :: wyj
 $B = (2 \cdot 3 - (-1),\ 2 \cdot (-1) - 4) = (7, -6)$, suma $= 1$.
 :::
+
+::: q num 3 d2
+W trójkącie prostokątnym kąt ostry ma 30°, a dłuższa przyprostokątna ma długość $6\sqrt{3}$. Oblicz obwód trójkąta, podając go w postaci $a + b\sqrt{3}$ — wpisz sumę $a + b$.
+:: ans 24
+:: wyj
+Krótsza przyprostokątna $6$, przeciwprostokątna $12$; obwód $18 + 6\sqrt{3}$ → $18 + 6 = 24$.
+:::
+
+::: q num 3 d3 tag=woj
+Romb ma bok 8 i kąt ostry 60°. Oblicz iloczyn długości jego przekątnych podzielony przez $\sqrt{3}$.
+:: ans 64
+:: wyj
+Krótsza przekątna dzieli romb na 2 trójkąty równoboczne → $e = 8$; dłuższa $f = 2 \cdot \frac{8\sqrt{3}}{2} = 8\sqrt{3}$. $ef = 64\sqrt{3}$ → $64$.
+:::
+
+::: q num 3 d2
+Oblicz pole trójkąta o wierzchołkach $A = (-2, -1)$, $B = (4, 1)$, $C = (1, 5)$.
+:: ans 15
+:: wyj
+Prostokąt opisany $6 \times 6 = 36$; trójkąty: $\frac{1}{2}\cdot6\cdot2 = 6$, $\frac{1}{2}\cdot3\cdot4 = 6$, $\frac{1}{2}\cdot3\cdot6 = 9$. $P = 36 - 21 = 15$.
+:::
+
+::: q single 2 d2
+Trójkąt prostokątny równoramienny ma przeciwprostokątną długości 10. Jego pole wynosi:
+- 50
++ 25
+- $25\sqrt{2}$
+- $50\sqrt{2}$
+:::
+
+::: q open 3 d3 tag=woj
+Punkty $A = (0, 0)$, $B = (6, 0)$ i $C$ tworzą trójkąt równoboczny, przy czym $C$ leży nad osią $OX$. Wyznacz współrzędne punktu $C$ i pole trójkąta.
+:: model
+$C$ leży na symetralnej $AB$: $x = 3$; wysokość $h = \frac{6\sqrt{3}}{2} = 3\sqrt{3}$, więc $C = (3, 3\sqrt{3})$. Pole $= \frac{6^2\sqrt{3}}{4} = 9\sqrt{3}$.
+:: klucz
+- 1 pkt: $x_C = 3$
+- 1 pkt: $y_C = 3\sqrt{3}$
+- 1 pkt: pole $9\sqrt{3}$
+:::
