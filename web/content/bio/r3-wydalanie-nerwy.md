@@ -17,11 +17,11 @@ summary: Układ moczowy i budowa nefronu, powstawanie moczu; neuron, potencjał 
 
 | Element | Proces |
 |---|---|
-| **kłębuszek nerkowy** (naczynia włosowate) w **torebce Bowmana** = ciałko nerkowe (w korze) | **filtracja** — pod ciśnieniem do torebki przechodzi osocze bez białek i krwinek → **mocz pierwotny** (~150–180 l/dobę) |
+| **kłębuszek nerkowy** (naczynia włosowate) w **torebce Bowmana** = ciałko nerkowe (w korze) | **filtracja** — pod ciśnieniem do torebki przechodzi osocze bez białek i krwinek → **mocz pierwotny** (≈150–180 l/dobę) |
 | **kanalik kręty I rzędu** (bliższy) | **resorpcja zwrotna** — glukozy (całej, w normie), aminokwasów, większości wody i soli |
 | **pętla Henlego** (rdzeń) | zagęszczanie moczu — odzyskiwanie wody i soli |
 | **kanalik kręty II rzędu** (dalszy) | resorpcja wody (pod wpływem **wazopresyny/ADH**) i jonów Na⁺ (aldosteron); **sekrecja** (wydzielanie) H⁺, K⁺, niektórych leków |
-| **kanalik zbiorczy** | dalsze zagęszczanie (ADH) → **mocz ostateczny** (~1,5 l/dobę) |
+| **kanalik zbiorczy** | dalsze zagęszczanie (ADH) → **mocz ostateczny** (≈1,5 l/dobę) |
 
 - Naczynie doprowadzające kłębuszka jest szersze od odprowadzającego → wysokie ciśnienie filtracji.
 - **Glukoza w moczu** — gdy jej stężenie we krwi przekracza próg nerkowy (cukrzyca).
@@ -54,7 +54,7 @@ Glukoza w moczu świadczy o :: Przekroczeniu progu nerkowego (np. cukrzyca).
 - **Czynnościowy** — bodziec progowy otwiera kanały **Na⁺**: Na⁺ wpływa → **depolaryzacja** (do ok. +30 mV); potem kanały K⁺ — K⁺ wypływa → **repolaryzacja**, krótka **hiperpolaryzacja**.
 - Zasada **„wszystko albo nic”**: bodziec podprogowy — brak potencjału; progowy i nadprogowy — potencjał o tej samej wielkości. Siła bodźca kodowana jest **częstotliwością** impulsów.
 - **Refrakcja** — chwila po impulsie, gdy neuron nie reaguje → impuls biegnie w jedną stronę.
-- Przewodzenie w włóknach z mieliną jest **skokowe** (od przewężenia do przewężenia) — znacznie szybsze (do ~120 m/s) niż w bezmielinowych.
+- Przewodzenie w włóknach z mieliną jest **skokowe** (od przewężenia do przewężenia) — znacznie szybsze (do ≈120 m/s) niż w bezmielinowych.
 
 ## Synapsy
 
@@ -147,7 +147,7 @@ Liczba par nerwów czaszkowych i rdzeniowych :: 12 i 31
 - **Zewnętrzne:** małżowina, przewód słuchowy, **błona bębenkowa**.
 - **Środkowe:** kosteczki — **młoteczek, kowadełko, strzemiączko** (wzmacniają drgania), **trąbka słuchowa (Eustachiusza)** wyrównuje ciśnienie z gardłem.
 - **Wewnętrzne:** **ślimak** (narząd Cortiego — receptory słuchu) i **narząd równowagi** (przedsionek, kanały półkoliste — ruch obrotowy, woreczek i łagiewka — położenie głowy).
-- Hałas powyżej ~85 dB uszkadza słuch.
+- Hałas powyżej ≈85 dB uszkadza słuch.
 
 Inne zmysły: smak (kubki smakowe — słodki, słony, kwaśny, gorzki, umami), węch (nabłonek węchowy), receptory skóry (dotyk, ucisk, ciepło, zimno, ból).
 

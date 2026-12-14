@@ -48,7 +48,7 @@ Hormon podtrzymujący ciążę :: Progesteron.
 
 **Homeostaza** — utrzymywanie względnej stałości środowiska wewnętrznego (temperatura, pH, stężenie glukozy i jonów, ciśnienie osmotyczne, ciśnienie krwi). **Zdrowie** = stan równowagi; **choroba** = zaburzenie homeostazy. Współpracują układy nerwowy i hormonalny.
 
-## Glukoza we krwi (norma na czczo ~70–99 mg/dl)
+## Glukoza we krwi (norma na czczo ≈70–99 mg/dl)
 
 Po posiłku glukoza ↑ → trzustka wydziela **insulinę** → komórki pobierają glukozę, wątroba i mięśnie tworzą glikogen → glukoza ↓. Między posiłkami/wysiłek: glukoza ↓ → **glukagon** → rozkład glikogenu wątrobowego → glukoza ↑. **Cukrzyca typu 1** — brak insuliny (autoimmunologiczne zniszczenie komórek β; leczenie insuliną); **typu 2** — oporność tkanek na insulinę (otyłość, brak ruchu).
 
@@ -91,20 +91,20 @@ Skutki przewlekłego stresu :: Nadciśnienie, osłabienie odporności, zaburzeni
 - **Układ męski:** jądra (w mosznie — niższa temperatura; plemniki i testosteron), najądrza (dojrzewanie plemników), nasieniowody, pęcherzyki nasienne i prostata (płyn nasienny), cewka moczowa, prącie.
 - **Układ żeński:** jajniki (komórki jajowe, hormony), jajowody (**zapłodnienie**), macica (zagnieżdżenie zarodka, rozwój płodu), pochwa.
 
-## Cykl menstruacyjny (~28 dni)
+## Cykl menstruacyjny (≈28 dni)
 
 | Faza | Dni | Jajnik | Macica | Hormony |
 |---|---|---|---|---|
 | menstruacja | 1–5 | — | złuszczanie błony śluzowej | niski poziom estrogenów i progesteronu |
 | folikularna | 1–13 | dojrzewa pęcherzyk Graafa | odbudowa błony śluzowej | **FSH** → wzrost pęcherzyka; **estrogeny** ↑ |
-| **owulacja** | ~14 | pęknięcie pęcherzyka, uwolnienie komórki jajowej | — | szczyt **LH** (wywołany wysokim poziomem estrogenów) |
+| **owulacja** | ≈14 | pęknięcie pęcherzyka, uwolnienie komórki jajowej | — | szczyt **LH** (wywołany wysokim poziomem estrogenów) |
 | lutealna | 15–28 | **ciałko żółte** | błona śluzowa grubieje, gotowa na zagnieżdżenie | **progesteron** (i estrogeny) ↑; bez zapłodnienia ciałko żółte zanika → spadek hormonów → menstruacja |
 
 Dni płodne — ok. 2–3 dni przed i po owulacji (plemniki żyją 2–3 doby, komórka jajowa ok. 24 h).
 
 ## Ciąża i rozwój
 
-Zapłodnienie w jajowodzie → **zygota** → podziały → zagnieżdżenie w macicy (~7. dzień) → **zarodek** (do 8. tygodnia — powstają narządy) → **płód**. **Łożysko** — wymiana gazów, pokarmu, zbędnych produktów; wydziela hormony; przenikają przez nie przeciwciała, ale też alkohol, nikotyna, leki, wirusy (różyczka). Ciąża ~40 tygodni (280 dni).
+Zapłodnienie w jajowodzie → **zygota** → podziały → zagnieżdżenie w macicy (≈7. dzień) → **zarodek** (do 8. tygodnia — powstają narządy) → **płód**. **Łożysko** — wymiana gazów, pokarmu, zbędnych produktów; wydziela hormony; przenikają przez nie przeciwciała, ale też alkohol, nikotyna, leki, wirusy (różyczka). Ciąża ≈40 tygodni (280 dni).
 
 Etapy życia: noworodek, niemowlę, dzieciństwo, **dojrzewanie** (zmiany fizyczne i psychiczne pod wpływem hormonów płciowych), dorosłość, starość.
 

@@ -8,7 +8,7 @@ summary: Składniki krwi, krzepnięcie, grupy krwi ABO i Rh, transfuzje, konflik
 
 # Krew i grupy krwi {bio-krew}
 
-**Krew** = osocze (~55%: woda, białka — albuminy, globuliny, fibrynogen; glukoza, sole, hormony) + elementy morfotyczne (~45%).
+**Krew** = osocze (≈55%: woda, białka — albuminy, globuliny, fibrynogen; glukoza, sole, hormony) + elementy morfotyczne (≈45%).
 
 | Element | Budowa | Funkcja | Powstaje |
 |---|---|---|---|
@@ -33,7 +33,7 @@ summary: Składniki krwi, krzepnięcie, grupy krwi ABO i Rh, transfuzje, konflik
 - **Krwiodawstwo:** honorowe, bezpłatne; ratuje życie (wypadki, operacje, leczenie nowotworów); dawca 18–65 lat, zdrowy.
 
 ::: fiszki
-Skład osocza :: Woda (~90%), białka (albuminy, globuliny, fibrynogen), sole, glukoza, hormony, mocznik.
+Skład osocza :: Woda (≈90%), białka (albuminy, globuliny, fibrynogen), sole, glukoza, hormony, mocznik.
 Dlaczego erytrocyty ssaków nie mają jądra? :: Więcej miejsca na hemoglobinę; mniejsze zużycie tlenu przez samą krwinkę.
 Gdzie powstają i gdzie są rozkładane erytrocyty? :: Powstają w czerwonym szpiku; rozkładane w wątrobie i śledzionie (żyją ok. 120 dni).
 Rola trombocytów :: Krzepnięcie krwi.
@@ -55,7 +55,7 @@ Hemofilia :: Dziedziczne zaburzenie krzepnięcia krwi (recesywne, sprzężone z 
 
 - **Zastawki:** przedsionkowo-komorowe — **trójdzielna** (prawa), **dwudzielna/mitralna** (lewa); **półksiężycowate** — u ujścia aorty i pnia płucnego. Zapobiegają cofaniu się krwi.
 - **Automatyzm:** impulsy powstają w **węźle zatokowo-przedsionkowym** (rozrusznik), dalej węzeł przedsionkowo-komorowy, pęczek Hisa, włókna Purkinjego.
-- **Cykl pracy serca:** skurcz przedsionków → skurcz komór (zastawki przedsionkowo-komorowe zamknięte, półksiężycowate otwarte) → rozkurcz. Tętno spoczynkowe ~70/min.
+- **Cykl pracy serca:** skurcz przedsionków → skurcz komór (zastawki przedsionkowo-komorowe zamknięte, półksiężycowate otwarte) → rozkurcz. Tętno spoczynkowe ≈70/min.
 - **Naczynia wieńcowe** odżywiają mięsień serca; zawał = martwica po zamknięciu tętnicy wieńcowej.
 
 | Naczynie | Budowa | Krew |
@@ -68,7 +68,7 @@ Hemofilia :: Dziedziczne zaburzenie krzepnięcia krwi (recesywne, sprzężone z 
 - **Duży (ustrojowy):** lewa komora → aorta → tętnice → naczynia włosowate tkanek → żyły → żyły główne → prawy przedsionek. Tętnicami płynie krew natleniona.
 - **Mały (płucny):** prawa komora → pień płucny → **tętnice płucne (krew odtlenowana!)** → płuca → **żyły płucne (krew natleniona!)** → lewy przedsionek.
 
-**Ciśnienie krwi:** skurczowe/rozkurczowe ~120/80 mm Hg; nadciśnienie — ryzyko zawału i udaru. Profilaktyka chorób krążenia: ruch, ograniczenie soli i tłuszczów nasyconych, niepalenie, kontrola ciśnienia i cholesterolu. Miażdżyca — złogi cholesterolu w tętnicach.
+**Ciśnienie krwi:** skurczowe/rozkurczowe ≈120/80 mm Hg; nadciśnienie — ryzyko zawału i udaru. Profilaktyka chorób krążenia: ruch, ograniczenie soli i tłuszczów nasyconych, niepalenie, kontrola ciśnienia i cholesterolu. Miażdżyca — złogi cholesterolu w tętnicach.
 
 ## Układ limfatyczny
 

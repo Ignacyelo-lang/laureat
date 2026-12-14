@@ -104,7 +104,7 @@ Laktaza :: Enzym jelitowy rozkładający laktozę (cukier mleczny).
 
 **Drogi oddechowe:** jama nosowa (ogrzewanie, nawilżanie, oczyszczanie — śluz i rzęski) → gardło → krtań (nagłośnia, struny głosowe) → tchawica (chrzęstne półpierścienie) → oskrzela → oskrzeliki → **pęcherzyki płucne**.
 
-- **Wymiana gazowa** zachodzi przez **dyfuzję** — z miejsca o wyższym do niższego stężenia (ciśnienia parcjalnego): w płucach O₂ do krwi, CO₂ do pęcherzyków; w tkankach odwrotnie. Pęcherzyki: cienkie ściany (nabłonek jednowarstwowy płaski), duża powierzchnia (~70–100 m²), oplecione naczyniami włosowatymi, surfaktant zapobiega zlepianiu.
+- **Wymiana gazowa** zachodzi przez **dyfuzję** — z miejsca o wyższym do niższego stężenia (ciśnienia parcjalnego): w płucach O₂ do krwi, CO₂ do pęcherzyków; w tkankach odwrotnie. Pęcherzyki: cienkie ściany (nabłonek jednowarstwowy płaski), duża powierzchnia (≈70–100 m²), oplecione naczyniami włosowatymi, surfaktant zapobiega zlepianiu.
 - **Wdech** (czynny): skurcz przepony (obniża się) i mięśni międzyżebrowych zewnętrznych → objętość klatki ↑, ciśnienie w płucach ↓ → powietrze wpływa.
 - **Wydech** (spoczynkowy bierny): rozkurcz mięśni → objętość ↓, ciśnienie ↑.
 - **Ośrodek oddechowy** — rdzeń przedłużony; główny bodziec — wzrost stężenia **CO₂** we krwi (spadek pH).

@@ -499,7 +499,7 @@ Przykład wirusa sprzyjającego nowotworom :: HPV (rak szyjki macicy) — istnie
 Rola enzymów restrykcyjnych :: Cięcie DNA w określonych sekwencjach („nożyczki molekularne”).
 Rola ligazy :: Łączenie fragmentów DNA.
 Co to jest wektor w inżynierii genetycznej? :: Nośnik genu, np. plazmid bakteryjny lub zmodyfikowany wirus.
-Etapy cyklu PCR i temperatury :: Denaturacja (~95 °C), przyłączanie starterów (~50–65 °C), wydłużanie (~72 °C).
+Etapy cyklu PCR i temperatury :: Denaturacja (≈95 °C), przyłączanie starterów (≈50–65 °C), wydłużanie (≈72 °C).
 Polimeraza Taq :: Termostabilna polimeraza DNA z bakterii gorących źródeł, używana w PCR.
 Ile razy więcej DNA po n cyklach PCR? :: $2^n$ razy.
 W którą stronę wędruje DNA w elektroforezie? :: Do anody (+), bo ma ładunek ujemny.
