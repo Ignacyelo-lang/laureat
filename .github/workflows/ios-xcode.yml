@@ -1,0 +1,50 @@
+name: iOS (Xcode, ręcznie)
+
+# Alternatywna kompilacja na runnerze macOS przez Xcode — uruchamiana tylko ręcznie
+# (Actions → „iOS (Xcode, ręcznie)” → Run workflow). Główna ścieżka to ios.yml (Linux).
+on:
+  workflow_dispatch:
+    inputs:
+      runner:
+        description: Runner macOS
+        default: macos-15
+        type: choice
+        options: [macos-15, macos-15-intel, macos-26]
+
+permissions:
+  contents: read
+
+jobs:
+  ipa:
+    runs-on: ${{ inputs.runner }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Interfejs i treści
+        working-directory: web
+        run: npm ci && npm run build
+        env:
+          APP_BUILD: ${{ github.run_number }}
+          APP_REPO: ${{ github.repository }}
+          APP_PAGES: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+      - name: Projekt
+        run: |
+          cp -R web/dist ios/Laureat/www
+          sed -i '' -e "s/__VERSION__/1.0.${{ github.run_number }}/" -e "s/__BUILD__/${{ github.run_number }}/" ios/Laureat/Info.plist
+          brew install xcodegen
+          cd ios && xcodegen generate
+      - name: Kompilacja
+        run: |
+          set -o pipefail
+          xcodebuild -project ios/Laureat.xcodeproj -scheme Laureat -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build | tail -n 30
+          mkdir -p Payload && cp -R build/Build/Products/Release-iphoneos/Laureat.app Payload/
+          zip -qry Laureat-xcode.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Laureat-xcode-ipa
+          path: Laureat-xcode.ipa
