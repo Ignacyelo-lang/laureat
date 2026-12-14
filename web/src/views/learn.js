@@ -150,7 +150,7 @@ export function reqMap({ id }) {
     h('div', { class: 'row' }, h('div', null, h('b', { style: { fontSize: '22px' } }, `${known}/${total}`), h('div', { class: 'small muted' }, 'oznaczone jako „umiem”')),
       h('div', null, h('b', { style: { fontSize: '22px' } }, `${covered}/${total}`), h('div', { class: 'small muted' }, 'z lekcją w aplikacji'))),
     h('div', { class: 'mt' }, bar(known / total)),
-    h('div', { class: 'small muted mt' }, 'Dotknij kółka, aby zmienić ocenę: nie umiem → częściowo → umiem. Punkty bez lekcji obejmują ściągawki, a lekcje dojdą w kolejnych aktualizacjach treści.')));
+    h('div', { class: 'small muted mt' }, 'Dotknij kółka, aby zmienić ocenę: nie umiem → częściowo → umiem. Linki pod punktem prowadzą do lekcji, które go omawiają.' + (covered < total ? ' Punkty bez lekcji obejmuje ściąga; lekcje dojdą w aktualizacjach treści.' : ''))));
   let stage = null;
   for (const g of subj.req) {
     if (g.stage !== stage) { stage = g.stage; b.appendChild(h('div', { class: 'stage' }, STAGES[stage])); }
