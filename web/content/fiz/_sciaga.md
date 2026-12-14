@@ -69,7 +69,7 @@
 | kąt graniczny | $\sin\alpha_{gr} = \frac{1}{n}$ |
 | zwierciadło kuliste | $f = \frac{r}{2}$ |
 | równanie soczewki / zwierciadła | $\frac{1}{f} = \frac{1}{x} + \frac{1}{y}$, $y = \frac{xf}{x - f}$ |
-| powiększenie | $p = \frac{|y|}{x} = \frac{h'}{h}$ |
+| powiększenie | $p = \frac{\lvert y \rvert}{x} = \frac{h'}{h}$ |
 | zdolność skupiająca | $Z = \frac{1}{f}$ [D] |
 | lupa | $p \approx \frac{25\ \text{cm}}{f}$ |
 | mikroskop | $p = p_{ob} \cdot p_{ok}$ |
