@@ -1,0 +1,8 @@
+node_modules/
+web/dist/
+ios/Laureat/www/
+ios/*.xcodeproj/
+build/
+Payload/
+*.ipa
+.DS_Store

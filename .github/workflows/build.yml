@@ -1,0 +1,104 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  web:
+    name: Aplikacja web + treści
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+        working-directory: web
+      - run: npm run build
+        working-directory: web
+        env:
+          APP_BUILD: ${{ github.run_number }}
+          APP_REPO: ${{ github.repository }}
+          APP_PAGES: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: web-dist
+          path: web/dist
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+  pages:
+    name: GitHub Pages (wersja przeglądarkowa i aktualizacje treści)
+    needs: web
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+  ios:
+    name: iOS (.ipa bez podpisu)
+    needs: web
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: web-dist
+          path: ios/Laureat/www
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      - name: Narzędzia
+        run: |
+          brew install xcodegen
+          xcodebuild -version
+      - name: Projekt Xcode
+        working-directory: ios
+        run: xcodegen generate
+      - name: Kompilacja
+        run: |
+          set -o pipefail
+          xcodebuild -project ios/Laureat.xcodeproj -scheme Laureat -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            MARKETING_VERSION=1.0.${{ github.run_number }} CURRENT_PROJECT_VERSION=${{ github.run_number }} \
+            build 2>&1 | tee xcodebuild.log | grep -E "error:|warning: .*Swift|BUILD (SUCCEEDED|FAILED)" || true
+          test -d build/Build/Products/Release-iphoneos/Laureat.app || (tail -n 60 xcodebuild.log; exit 1)
+      - name: Pakowanie .ipa
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/Laureat.app Payload/
+          zip -qry Laureat.ipa Payload
+          ls -lh Laureat.ipa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Laureat-ipa
+          path: Laureat.ipa
+      - name: Wydanie (Releases)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: Laureat 1.0.${{ github.run_number }}
+          body: |
+            Plik **Laureat.ipa** — zainstaluj przez Sideloadly (Windows) swoim Apple ID.
+            Treści można później aktualizować w aplikacji: Więcej → Aktualizacje.
+          files: Laureat.ipa
+          make_latest: true
