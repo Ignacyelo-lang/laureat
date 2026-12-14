@@ -150,13 +150,13 @@ a) ~Na2CO3 + 2HCl -> 2NaCl + H2O + CO2~; ~CO3^2- + 2H^+ -> H2O + CO2~. b) ~FeCl3
 :::
 
 ::: q open 3 d3 tag=woj
-W probówce zmieszano roztwory dwóch spośród substancji: ~BaCl2~, ~KCl~, ~HCl~, ~Cu(NO3)2~, ~Al2(SO4)3~. Powstała klarowna, niebieska mieszanina bez osadu i bez gazu. Wskaż, które dwie substancje mogły zostać zmieszane, i uzasadnij.
+W trzech nieopisanych probówkach znajdują się roztwory: ~HCl~, ~BaCl2~ i ~Na2SO4~. Masz do dyspozycji wyłącznie roztwór ~Na2CO3~. Opisz, jak zidentyfikować zawartość probówek (obserwacje) i zapisz równania zachodzących reakcji w formie jonowej skróconej.
 :: model
-Niebieska barwa pochodzi od jonów ~Cu^2+~, więc jedną z substancji jest ~Cu(NO3)2~. Drugą może być ~BaCl2~, ~KCl~ lub ~HCl~ — żadna z nich nie tworzy osadu z ~Cu(NO3)2~. Nie może to być ~Al2(SO4)3~ z ~BaCl2~ (osad ~BaSO4~), ale ~Al2(SO4)3~ z ~Cu(NO3)2~ też nie daje osadu — więc również możliwe. Przykładowa poprawna para: ~Cu(NO3)2~ i ~KCl~.
+Do każdej probówki dodajemy ~Na2CO3~. HCl — wydzielają się pęcherzyki gazu: ~CO3^2- + 2H^+ -> H2O + CO2~. ~BaCl2~ — wytrąca się biały osad: ~Ba^2+ + CO3^2- -> BaCO3~. ~Na2SO4~ — brak widocznych zmian.
 :: klucz
-- 1 pkt: wskazanie Cu(NO₃)₂ jako źródła niebieskiej barwy (jony Cu²⁺)
-- 1 pkt: poprawna druga substancja
-- 1 pkt: uzasadnienie (brak osadu/gazu)
+- 1 pkt: poprawne obserwacje dla trzech probówek
+- 1 pkt: równanie dla HCl
+- 1 pkt: równanie dla BaCl₂
 :::
 
 ::: q multi 2 d2

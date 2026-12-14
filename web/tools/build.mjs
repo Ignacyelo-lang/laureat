@@ -316,6 +316,8 @@ function buildContent() {
     }
     sections.sort((a, b) => a.order - b.order);
     const data = { id, name, built: BUILT, sections, req: parseReqs(path.join(dir, '_wymagania.md')), sheets: parseSheets(path.join(dir, '_sciaga.md'), id) };
+    const lessonIds = new Set(sections.flatMap((s) => s.lessons.map((l) => l.id)));
+    for (const g of data.req) for (const it of g.items) for (const l of it.l) if (!lessonIds.has(l)) warn(id + '/_wymagania.md', 'nieznana lekcja ' + l);
     const json = JSON.stringify(data);
     const file = id + '.json';
     fs.writeFileSync(path.join(DIST, 'content', file), json);
