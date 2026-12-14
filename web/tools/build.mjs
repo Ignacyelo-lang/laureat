@@ -296,7 +296,8 @@ function parseSheets(file, subject) {
     const nl = p.indexOf('\n');
     const head = p.slice(0, nl).trim(); const bodyMd = p.slice(nl + 1);
     const m = head.match(/^(.+?)\s*(?:\{([\w-]+)\})?$/);
-    out.push({ id: m[2] || subject + '-s' + hash(head), title: m[1], html: md(bodyMd, path.relative(ROOT, file)) });
+    const withWidgets = bodyMd.replace(/^::: widget (\w+)\s*(\{.*\})?\s*\n:::\s*$/gm, (_, w, p) => `\n<div class="widget" data-w="${w}" data-p='${(p || '{}').replace(/'/g, '&#39;')}'></div>\n`);
+    out.push({ id: m[2] || subject + '-s' + hash(head), title: m[1], html: md(withWidgets, path.relative(ROOT, file)) });
   }
   return out;
 }
