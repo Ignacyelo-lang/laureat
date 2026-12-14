@@ -4,7 +4,6 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as esbuild from 'esbuild';
 import katex from 'katex';
-import 'katex/contrib/mhchem';
 import { marked } from 'marked';
 import { ARCHIVE } from './archive.mjs';
 
@@ -47,12 +46,11 @@ function chem(s) {
   return '<span class="ce">' + s.split(/(\s+)/).map((tok) => (/^\s+$/.test(tok) ? tok : chemTok(tok))).join('') + '</span>';
 }
 function tex(src, display, file) {
-  try {
-    return katex.renderToString(src, { displayMode: display, throwOnError: true, output: 'html', strict: 'ignore', trust: false });
-  } catch (e) {
-    warn(file, 'KaTeX: ' + e.message.slice(0, 120) + ' w: ' + src.slice(0, 60));
-    return '<code>' + src.replace(/</g, '&lt;') + '</code>';
-  }
+  // walidacja przy budowaniu, renderowanie na urządzeniu (mniejsze paczki treści)
+  try { katex.renderToString(src, { displayMode: display, throwOnError: true, output: 'html', strict: 'ignore', trust: false }); }
+  catch (e) { warn(file, 'KaTeX: ' + e.message.slice(0, 120) + ' w: ' + src.slice(0, 60)); }
+  const esc = src.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  return display ? `<span class="md">${esc}</span>` : `<span class="m">${esc}</span>`;
 }
 function md(text, file, inline = false) {
   const ph = [];

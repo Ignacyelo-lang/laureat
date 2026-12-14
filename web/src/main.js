@@ -1,4 +1,5 @@
 // Laureat — punkt wejścia: router, pasek kart, start
+import './math.js';
 import { h, icon, haptic } from './ui.js';
 import { loadState, state, applyTheme } from './store.js';
 import { loadContent } from './content.js';
@@ -96,7 +97,7 @@ function render(anim) {
 }
 
 export function go(path, { replace = false, anim = 'push' } = {}) {
-  if (path === curPath() && !replace) return;
+  if (path === curPath() && !replace) { render('fade'); return; }
   if (replace) history.replaceState({ d: depth }, '', '#' + path);
   else { depth++; history.pushState({ d: depth }, '', '#' + path); }
   render(replace ? 'fade' : anim);

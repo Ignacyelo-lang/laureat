@@ -212,6 +212,8 @@ select.input{appearance:none;-webkit-appearance:none}
 .figure svg{max-width:100%;height:auto}
 .figure figcaption,.struct+.cap{font-size:13px;color:var(--label2);margin-top:4px;text-align:center}
 .katex{font-size:1.06em}
+.md{display:block;margin:12px 0;overflow-x:auto;overflow-y:hidden;text-align:center}
+.md>.katex-display{margin:0}
 .katex-display{margin:12px 0;overflow-x:auto;overflow-y:hidden;padding:4px 0}
 .ce sub,.ce sup{font-size:.72em;line-height:0}
 .lfoot{margin:28px 20px 0}

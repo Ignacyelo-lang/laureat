@@ -4,7 +4,7 @@ import { recordAnswer, state, save, logActivity } from './store.js';
 
 export const TYPE_LABEL = { single: 'jednokrotny wybór', multi: 'wielokrotny wybór', tf: 'prawda / fałsz', match: 'dopasowanie', order: 'kolejność', fill: 'uzupełnij', num: 'obliczenia', text: 'krótka odpowiedź', open: 'otwarte' };
 const LETTERS = 'ABCDEFGHIJ';
-const normTxt = (t) => String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ł/g, 'l').replace(/[\s.,;:!?()"'„”-]+/g, ' ').trim();
+const normTxt = (t) => String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ł/g, 'l').replace(/[\s.,;:!?()"'„”\-–—]+/g, ' ').trim();
 
 export function parseNum(s) {
   if (s == null) return NaN;
